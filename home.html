@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stickify - Home</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+    <div class="home_wrapper">
+        <nav class="nav">
+            <div class="nav_logo">
+                <a href="./home.html">✍ Stickify</a>
+            </div>
+            <div class="nav_user" id="navUser"></div>
+        </nav>
+
+        <div class="home_grid">
+            <div class="home_form">
+                <form>
+                    <div class="form_group">
+                        <label for="note">Note</label>
+                        <textarea id="note" placeholder="Enter Note..."></textarea>
+                    </div>
+                    <div class="form_group">
+                        <label for="bgColor">Background Color</label>
+                        <select id="noteBg">
+                            <option value="">Select Background</option>
+                            <option value="#cc8792">Default</option>
+                            <option value="#0e145f">Dark Blue</option>
+                            <option value="#845f0f">Brown</option>
+                            <option value="#b307b3">Purple</option>
+                            <option value="#247624">Green</option>
+                            <option value="#808080">Grey</option>
+                        </select>
+                    </div>
+                    <div class="form_btn">
+                        <button id="noteBtn" type="button">Create</button>
+                    </div>
+                </form>
+            </div>
+            <div class="home_notes" id="home_notes"></div>
+    </div>
+</body>
+<script src="./home.js"></script>
+
+</html>
